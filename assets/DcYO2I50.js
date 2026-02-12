@@ -1,0 +1,1 @@
+import{k as b,O as k,b as t,A as h,W as A}from"./BwjLF3bw.js";function u(r,i){return r===i||r?.[A]===i}function T(r={},i,a,O){return b(()=>{var f,s;return k(()=>{f=s,s=[],t(()=>{r!==a(...s)&&(i(r,...s),f&&u(a(...f),r)&&i(null,...f))})}),()=>{h(()=>{s&&u(a(...s),r)&&i(null,...s)})}}),r}export{T as b};
